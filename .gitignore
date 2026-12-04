@@ -221,3 +221,12 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+
+# CloudShield additions
+.env
+*.pem
+*.key
+credentials*
+*.sqlite
+*.db
